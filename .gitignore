@@ -1,2 +1,5 @@
 __pycache__
 /test-data
+*.ext2
+*.ext3
+*.ext4
